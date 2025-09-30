@@ -2430,5 +2430,3 @@ make_panel <- function(model_name, response_var) {
 
 ### makepanel("malli", "muuttuja")
 make_panel("XGBoost", "P51KN1131")
-
-
